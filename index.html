@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaque César Vereda | Desenvolvedor Oracle CX Sales & Full-Stack</title>
+  <meta
+    name="description"
+    content="Portfólio profissional de Isaque César Vereda — Desenvolvedor Oracle CX Sales (OSC, CPQ, Incentive Compensation, OCI) e Full-Stack com mais de 5 anos de experiência."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Início">
+        <span class="brand-badge">IV</span>
+        <span class="brand-text">Isaque<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a href="#experiencia" data-i18n="nav.experience">Carreira</a>
+        <a href="#consultoria" data-i18n="nav.consultancy">Consultoria</a>
+        <a href="#skills" data-i18n="nav.skills">Stack</a>
+        <a href="#projetos" data-i18n="nav.projects">GitHub</a>
+        <a href="#formacao" data-i18n="nav.education">Formação</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="icon-btn" type="button" title="Mudar idioma / Switch language" aria-label="Mudar idioma">
+          <span id="lang-label">EN</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Alternar tema" aria-label="Alternar tema">
+          <svg id="icon-sun" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Abrir menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-nav" class="mobile-nav hidden">
+      <a href="#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="#experiencia" data-i18n="nav.experience">Carreira</a>
+      <a href="#consultoria" data-i18n="nav.consultancy">Consultoria</a>
+      <a href="#skills" data-i18n="nav.skills">Stack</a>
+      <a href="#projetos" data-i18n="nav.projects">GitHub</a>
+      <a href="#formacao" data-i18n="nav.education">Formação</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero.badge">5+ anos em TI • Oracle CX Sales & Full-Stack TypeScript</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero.greeting">Olá, eu sou</span>
+          <span class="gradient-text">Isaque César Vereda</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Desenvolvedor Pleno especializado no ecossistema <strong>Oracle CX</strong> (OSC, CPQ, Incentive Compensation e OCI) e engenheiro <strong>Full-Stack</strong> (TypeScript, Next.js, React, Node.js e PHP). Transformo regras de negócio complexas em integrações resilientes e produtos digitais prontos para escala.
+        </p>
+
+        <div class="hero-traits">
+          <span class="trait-chip">😊 <span data-i18n="trait.smiling">Sorridente</span></span>
+          <span class="trait-chip">🎯 <span data-i18n="trait.objective">Objetivo</span></span>
+          <span class="trait-chip">🚀 <span data-i18n="trait.determined">Determinado</span></span>
+          <span class="trait-chip">🤝 <span data-i18n="trait.helpful">Prestativo</span></span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#contato" class="btn btn-primary" data-i18n="hero.ctaPrimary">Vamos conversar</a>
+          <a href="https://www.linkedin.com/in/isaquevereda/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            LinkedIn
+          </a>
+          <a href="https://github.com/isaquevereda" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            GitHub
+          </a>
+          <button id="print-cv" type="button" class="btn btn-ghost" data-i18n="hero.printCv">
+            Imprimir / PDF
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Resumo rápido">
+        <div class="profile-header">
+          <div class="avatar-ring">
+            <img id="gh-avatar" src="https://github.com/isaquevereda.png" alt="Foto de perfil de Isaque César Vereda" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';" />
+            <div id="avatar-fallback" class="avatar-fallback" style="display:none;">IV</div>
+          </div>
+          <div>
+            <h2>Isaque César Vereda</h2>
+            <p class="role-label">Developer Oracle CX Sales</p>
+            <p class="location-label">São Paulo / ABC Paulista • Brasil</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <span class="metric-value">5+</span>
+            <span class="metric-label" data-i18n="hero.yearsExp">Anos em TI</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">4</span>
+            <span class="metric-label" data-i18n="hero.oracleCerts">Certificações Oracle</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value" id="gh-repos-count">—</span>
+            <span class="metric-label" data-i18n="hero.publicRepos">Repos no GitHub</span>
+          </div>
+        </div>
+
+        <div class="quick-stack">
+          <span class="mono-tag">Oracle OSC & CPQ</span>
+          <span class="mono-tag">Groovy & BML</span>
+          <span class="mono-tag">IA, Agentes & n8n</span>
+          <span class="mono-tag">Cloud (OCI / Vercel)</span>
+          <span class="mono-tag">TypeScript / Next.js</span>
+          <span class="mono-tag">REST / SOAP</span>
+        </div>
+
+        <div class="hero-contact">
+          <a href="mailto:devisaquevereda@gmail.com">✉ devisaquevereda@gmail.com</a>
+          <a href="https://wa.me/5511933390717" target="_blank" rel="noopener noreferrer">💬 (11) 93339-0717</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Sobre Mim & Qualidades -->
+    <section id="sobre" class="section container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="about.kicker">Essência & Perfil</span>
+        <h2 class="section-title" data-i18n="about.title">Muito além do código: como eu trabalho</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-narrative">
+          <p data-i18n="about.p1">
+            Sou Técnico em Desenvolvimento de Sistemas pela <strong>ETEC Jorge Street</strong> e Tecnólogo em Gestão da Tecnologia da Informação pela <strong>UNIP</strong>, com formação Full-Stack pelo <strong>Instituto PROA</strong>. Ao longo de mais de 5 anos na área de tecnologia, construí uma carreira unindo visão de negócio, arquitetura de integrações e entrega prática.
+          </p>
+          <p data-i18n="about.p2">
+            Atualmente atuo como <strong>Desenvolvedor e Configurador Pleno</strong> na <strong>Infinity</strong>, resolvendo desafios complexos no ecossistema Oracle CX (Sales Cloud, CPQ, Incentive Compensation e OCI) para diferentes clientes corporativos. Acredito que tecnologia só faz sentido quando simplifica a rotina das pessoas e gera resultado real.
+          </p>
+          <div class="languages-row">
+            <span class="lang-badge">🇧🇷 <span data-i18n="about.langPt">Português (Nativo)</span></span>
+            <span class="lang-badge">🇺🇸 <span data-i18n="about.langEn">Inglês (Intermediário)</span></span>
+          </div>
+        </div>
+
+        <div class="qualities-grid">
+          <article class="card quality-card">
+            <div class="quality-icon">😊</div>
+            <h3 data-i18n="qualities.q1Title">Sorridente & Comunicativo</h3>
+            <p data-i18n="qualities.q1Desc">Levo leveza e boa energia para o dia a dia, facilitando o diálogo entre times técnicos e áreas de negócio.</p>
+          </article>
+
+          <article class="card quality-card">
+            <div class="quality-icon">🎯</div>
+            <h3 data-i18n="qualities.q2Title">Objetivo</h3>
+            <p data-i18n="qualities.q2Desc">Foco claro na causa raiz do problema, priorizando soluções simples, escaláveis e que entregam valor rápido.</p>
+          </article>
+
+          <article class="card quality-card">
+            <div class="quality-icon">🚀</div>
+            <h3 data-i18n="qualities.q3Title">Determinado</h3>
+            <p data-i18n="qualities.q3Desc">Não recuo diante de integrações difíceis ou incidentes críticos — investigo até destravar e estabilizar.</p>
+          </article>
+
+          <article class="card quality-card">
+            <div class="quality-icon">🤝</div>
+            <h3 data-i18n="qualities.q4Title">Prestativo & Colaborativo</h3>
+            <p data-i18n="qualities.q4Desc">Sempre pronto para apoiar colegas, revisar código, compartilhar aprendizados e somar com a equipe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência Profissional -->
+    <section id="experiencia" class="section container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="exp.kicker">Trajetória</span>
+        <h2 class="section-title" data-i18n="exp.title">Experiência Profissional</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-period">Maio/2022 – Atual</span>
+            <span class="timeline-badge current" data-i18n="exp.currentBadge">Atual</span>
+          </div>
+          <h3>Developer Pleno — Infinity <span class="muted-inline">(Consultoria)</span></h3>
+          <p class="timeline-desc" data-i18n="exp.infinityDesc">
+            Atuação na equipe de sustentação e evolução, desenvolvendo customizações, automações e melhorias para ambientes de CRM corporativos com ferramentas Oracle (<strong>OSC</strong>, <strong>CPQ</strong>, <strong>Incentive Compensation</strong> e <strong>OCI</strong>). Uso intensivo de <strong>BML (CPQ Language)</strong>, <strong>Groovy Script</strong> e <strong>JavaScript</strong>, além de desenho e manutenção de integrações <strong>REST</strong> e <strong>SOAP</strong> com múltiplos sistemas externos.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Oracle OSC</span>
+            <span class="tag">Oracle CPQ</span>
+            <span class="tag">Incentive Compensation</span>
+            <span class="tag">OCI</span>
+            <span class="tag">BML</span>
+            <span class="tag">Groovy Script</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">REST / SOAP</span>
+          </div>
+        </article>
+
+        <article class="timeline-item card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-period">Agosto/2021 – Maio/2022</span>
+          </div>
+          <h3>Developer Júnior — R2SIS</h3>
+          <p class="timeline-desc" data-i18n="exp.r2sisDesc">
+            Desenvolvimento de sistemas Web Full-Stack utilizando <strong>PHP</strong>, <strong>JavaScript</strong>, <strong>HTML5</strong> e <strong>CSS3</strong>, com frameworks e bibliotecas como <strong>CodeIgniter 3 e 4</strong>, <strong>jQuery</strong> e <strong>Bootstrap</strong>. Modelagem e manutenção de bancos de dados relacionais (<strong>MySQL</strong> e <strong>SQL Server</strong>) atuando com metodologia ágil <strong>Scrum</strong>.
+          </p>
+          <div class="tag-row">
+            <span class="tag">PHP</span>
+            <span class="tag">CodeIgniter 3 & 4</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">jQuery & Bootstrap</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Scrum</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Atuação em Consultoria (NDA-Safe) -->
+    <section id="consultoria" class="section container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="cons.kicker">Experiência Multiempresa (NDA-Safe)</span>
+        <h2 class="section-title" data-i18n="cons.title">Atuação em Clientes Corporativos via Consultoria</h2>
+        <p class="section-lead" data-i18n="cons.lead">
+          Por atuar em consultoria (Infinity), participei de projetos e sustentações em diversas empresas de grande porte. Em respeito a acordos de confidencialidade (NDA), os nomes dos clientes são preservados — abaixo estão as frentes técnicas e entregas realizadas nesses ambientes.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filtrar frentes de consultoria">
+        <button class="filter-btn active" data-filter="all" data-i18n="cons.filterAll">Todas as frentes</button>
+        <button class="filter-btn" data-filter="crm">Oracle CX / CRM</button>
+        <button class="filter-btn" data-filter="cpq">CPQ & Precificação</button>
+        <button class="filter-btn" data-filter="integration">Integrações & Cloud</button>
+      </div>
+
+      <div class="consultancy-grid" id="consultancy-grid">
+        <article class="card consultancy-card" data-category="crm">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="cons.c1Badge">Vendas & CRM Corporativo</span>
+            <span class="nda-lock" title="Cliente preservado por confidencialidade">🔒 NDA</span>
+          </div>
+          <h3 data-i18n="cons.c1Title">Customizações & Automações em Oracle Sales Cloud (OSC)</h3>
+          <p data-i18n="cons.c1Desc">
+            Criação de triggers, validações de negócio, objetos customizados e rotinas automatizadas em Groovy Script para otimizar o funil comercial de equipes de vendas B2B.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Oracle OSC</span>
+            <span class="tag">Groovy Script</span>
+            <span class="tag">Application Composer</span>
+          </div>
+        </article>
+
+        <article class="card consultancy-card" data-category="cpq">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="cons.c2Badge">Cotação & Precificação</span>
+            <span class="nda-lock" title="Cliente preservado por confidencialidade">🔒 NDA</span>
+          </div>
+          <h3 data-i18n="cons.c2Title">Motor de Regras & Propostas no Oracle CPQ</h3>
+          <p data-i18n="cons.c2Desc">
+            Desenvolvimento e manutenção de regras de configuração, cálculo de descontos, aprovações e geração de propostas comerciais usando BML e JavaScript.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Oracle CPQ</span>
+            <span class="tag">BML</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="card consultancy-card" data-category="crm">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="cons.c3Badge">Performance Comercial</span>
+            <span class="nda-lock" title="Cliente preservado por confidencialidade">🔒 NDA</span>
+          </div>
+          <h3 data-i18n="cons.c3Title">Sustentação em Oracle Incentive Compensation</h3>
+          <p data-i18n="cons.c3Desc">
+            Apoio técnico e ajustes em regras de comissionamento, apuração de metas e suporte contínuo às áreas financeiras e comerciais durante fechamentos mensais.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Incentive Compensation</span>
+            <span class="tag">Sustentação</span>
+            <span class="tag">Regras de Negócio</span>
+          </div>
+        </article>
+
+        <article class="card consultancy-card" data-category="integration">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="cons.c4Badge">Arquitetura & APIs</span>
+            <span class="nda-lock" title="Cliente preservado por confidencialidade">🔒 NDA</span>
+          </div>
+          <h3 data-i18n="cons.c4Title">Integrações REST / SOAP & Ecossistema OCI</h3>
+          <p data-i18n="cons.c4Desc">
+            Integração bidirecional entre Oracle CX, ERPs e serviços externos via APIs REST e SOAP, garantindo consistência de cadastros, pedidos e dados de clientes.
+          </p>
+          <div class="tag-row">
+            <span class="tag">REST API</span>
+            <span class="tag">SOAP / XML</span>
+            <span class="tag">OCI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stack Técnica -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="skills.kicker">Competências</span>
+        <h2 class="section-title" data-i18n="skills.title">Stack Tecnológica & Ferramentas</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Oracle CX & Cloud</h3>
+          <div class="skill-pills">
+            <span>Oracle Sales Cloud (OSC)</span>
+            <span>Oracle CPQ</span>
+            <span>Incentive Compensation</span>
+            <span>Oracle Cloud Infrastructure (OCI)</span>
+            <span>BML (CPQ Language)</span>
+            <span>Groovy Script</span>
+          </div>
+        </div>
+
+        <div class="card skill-group">
+          <h3 data-i18n="skills.fullstack">Desenvolvimento Full-Stack</h3>
+          <div class="skill-pills">
+            <span>TypeScript</span>
+            <span>JavaScript</span>
+            <span>Next.js & React</span>
+            <span>Node.js</span>
+            <span>Tailwind CSS</span>
+            <span>PHP (Laravel / CodeIgniter)</span>
+            <span>Java (Spring Boot)</span>
+            <span>C#</span>
+          </div>
+        </div>
+
+        <div class="card skill-group">
+          <h3 data-i18n="skills.data">IA, Automação, Cloud & Dados</h3>
+          <div class="skill-pills">
+            <span>Inteligência Artificial & Agentes</span>
+            <span>n8n (Automações & Fluxos)</span>
+            <span>Cloud (OCI / Vercel / Supabase)</span>
+            <span>APIs REST & SOAP</span>
+            <span>PostgreSQL & Prisma / Drizzle</span>
+            <span>MySQL & SQL Server</span>
+            <span>Docker & Git</span>
+            <span>Scrum / Ágil</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos do GitHub -->
+    <section id="projetos" class="section container">
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-kicker" data-i18n="projects.kicker">Portfólio Técnico & Open Source</span>
+          <h2 class="section-title" data-i18n="projects.title">Últimos Projetos & GitHub</h2>
+        </div>
+        <a href="https://github.com/isaquevereda" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <span data-i18n="projects.viewAll">Ver perfil completo</span> ↗
+        </a>
+      </div>
+
+      <div class="featured-projects-grid">
+        <article class="card featured-project-card">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="proj.p1Badge">ERP • Produção / Full-Stack</span>
+            <span class="nda-lock">2026</span>
+          </div>
+          <h3>Higicon ERP — Gestão Inteligente de Serviços</h3>
+          <p data-i18n="proj.p1Desc">
+            Sistema ERP web completo para gestão operacional, comercial, documental, financeira e fiscal de serviços ambientais. Inclui agenda inteligente, geração de PDFs/QR Codes, gráficos analíticos e testes automatizados.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Next.js 15</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Prisma ORM</span>
+            <span class="tag">PostgreSQL / Supabase</span>
+            <span class="tag">Tailwind CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://higicon.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="proj.liveDemo">Acessar App ↗</a>
+            <a href="https://github.com/isaquevereda/higicon-erp" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card featured-project-card">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="proj.p2Badge">SaaS • Gestão Setorial</span>
+            <span class="nda-lock">2026</span>
+          </div>
+          <h3>CREIO</h3>
+          <p data-i18n="proj.p2Desc">
+            Plataforma web completa para gestão administrativa, organizacional e financeira do CREIO, centralizando indicadores em tempo real, cadastro de líderes, eventos, reuniões e exportação de relatórios em PDF e Excel.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React 19</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">TanStack Start</span>
+            <span class="tag">Supabase & Drizzle</span>
+            <span class="tag">Recharts</span>
+          </div>
+          <div class="project-links">
+            <a href="https://creio-youth-hub.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="proj.liveDemo">Acessar App ↗</a>
+            <a href="https://github.com/isaquevereda/creio-youth-hub" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card featured-project-card">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="proj.p3Badge">Back-end • Arquitetura</span>
+            <span class="nda-lock">Node.js</span>
+          </div>
+          <h3>SOLID User API</h3>
+          <p data-i18n="proj.p3Desc">
+            API REST para gerenciamento de usuários desenvolvida com foco em arquitetura limpa, desacoplamento de camadas e aplicação prática dos princípios SOLID em TypeScript.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Node.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">SOLID</span>
+            <span class="tag">API REST</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/isaquevereda/solid-api-usuario" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card featured-project-card">
+          <div class="card-top">
+            <span class="sector-badge" data-i18n="proj.p4Badge">Front-end • DevOps</span>
+            <span class="nda-lock">React / Docker</span>
+          </div>
+          <h3>Ignite Lab React & Guia Docker</h3>
+          <p data-i18n="proj.p4Desc">
+            Plataforma de eventos e aulas em vídeo construída com React e TypeScript (deploy na Vercel), além de um guia prático passo a passo para instalação e uso de containers Docker.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Vercel</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/isaquevereda/ignite-lab-react" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ignite Lab ↗</a>
+            <a href="https://github.com/isaquevereda/instalacao-docker" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Guia Docker ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub-heading" data-i18n="projects.liveFeedTitle">Outros repositórios recentes no GitHub</h3>
+      <div id="github-status" class="github-status" data-i18n="projects.loading">
+        Carregando repositórios públicos de @isaquevereda...
+      </div>
+
+      <div id="github-repos" class="repos-grid"></div>
+    </section>
+
+    <!-- Formação & Certificações -->
+    <section id="formacao" class="section container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="edu.kicker">Base Acadêmica</span>
+        <h2 class="section-title" data-i18n="edu.title">Formação & Certificações</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="card edu-column">
+          <h3 data-i18n="edu.academicTitle">Formação Acadêmica & Cursos</h3>
+          <ul class="edu-list">
+            <li>
+              <strong>Gestão em Tecnologia da Informação</strong>
+              <span>UNIP – São Paulo, SP • Ago/2019 a Jul/2021</span>
+            </li>
+            <li>
+              <strong>Técnico em Desenvolvimento de Sistemas</strong>
+              <span>ETEC Jorge Street – São Caetano do Sul, SP • Fev/2019 a Jul/2020</span>
+            </li>
+            <li>
+              <strong>Desenvolvedor Web Full-Stack</strong>
+              <span>Instituto PROA</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card edu-column">
+          <h3 data-i18n="edu.certsTitle">Certificações Oficiais</h3>
+          <div class="cert-cards">
+            <div class="cert-item">
+              <span class="cert-year">2026</span>
+              <div>
+                <strong>Oracle Fusion AI Agent Studio Certified Foundations Associate - Rel 1</strong>
+                <span>Oracle University • Nov/2026</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <span class="cert-year">2026</span>
+              <div>
+                <strong>Oracle Fusion Cloud Applications CX Process Essentials Certified - Rel 1</strong>
+                <span>Oracle University • Nov/2026</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <span class="cert-year">2025</span>
+              <div>
+                <strong>OCI AI Foundations</strong>
+                <span>Oracle Cloud Infrastructure</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <span class="cert-year">2023</span>
+              <div>
+                <strong>OCI Foundations</strong>
+                <span>Oracle Cloud Infrastructure</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section container">
+      <div class="card contact-box">
+        <div>
+          <span class="section-kicker" data-i18n="contact.kicker">Próximo Passo</span>
+          <h2 class="section-title" data-i18n="contact.title">Vamos construir algo juntos?</h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            Estou sempre aberto a trocar ideias sobre tecnologia, ecossistema Oracle CX, desenvolvimento Full-Stack e novos desafios profissionais.
+          </p>
+          <div class="contact-meta">
+            <span>✉ <a href="mailto:devisaquevereda@gmail.com">devisaquevereda@gmail.com</a></span>
+            <span>💬 <a href="https://wa.me/5511933390717" target="_blank" rel="noopener noreferrer">(11) 93339-0717</a></span>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="https://wa.me/5511933390717" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            WhatsApp
+          </a>
+          <a href="mailto:devisaquevereda@gmail.com" class="btn btn-secondary">
+            E-mail
+          </a>
+          <a href="https://www.linkedin.com/in/isaquevereda/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            LinkedIn
+          </a>
+          <a href="https://github.com/isaquevereda" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Isaque César Vereda. <span data-i18n="footer.rights">Desenvolvido com objetividade, dedicação e um sorriso.</span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
